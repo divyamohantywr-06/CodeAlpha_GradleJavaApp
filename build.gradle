@@ -1,0 +1,15 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.codealpha'
+version = '1.0'
+
+application {
+   mainClass = 'com.codealpha.App'
+}
+
+repositories {
+    mavenCentral()
+}       
